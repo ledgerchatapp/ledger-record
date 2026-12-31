@@ -1,6 +1,6 @@
 # Security
 
-**Please do not open a public issue for a vulnerability.** Use [Report a vulnerability](https://github.com/ledgerchatapp/ledgerchat-record/security/advisories/new), which only the maintainers can read.
+**Please do not open a public issue for a vulnerability.** Use [Report a vulnerability](https://github.com/ledgerchatapp/ledger-record/security/advisories/new), which only the maintainers can read.
 
 Tell us what you did, what happened and what you expected. A failing test is the best report.
 

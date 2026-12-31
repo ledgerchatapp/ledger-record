@@ -16,8 +16,8 @@ A record is ciphertext that opens only for the people it names. The chat message
 It needs Node 22.12 or later, or a browser with Web Crypto.
 
 ```bash
-git clone https://github.com/ledgerchatapp/ledgerchat-record.git
-cd ledgerchat-record
+git clone https://github.com/ledgerchatapp/ledger-record.git
+cd ledger-record
 npm ci --ignore-scripts
 npm run example
 ```
@@ -73,7 +73,7 @@ npm test
 npm run typecheck
 ```
 
-Report a vulnerability in [private](SECURITY.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before a pull request. Report a vulnerability in [private](SECURITY.md).
 
 ## License
 
