@@ -6,10 +6,10 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ledgerchatapp/ledgerchat-record.git"
+    "url": "git+https://github.com/ledgerchatapp/ledger-record.git"
   },
-  "homepage": "https://github.com/ledgerchatapp/ledgerchat-record#readme",
-  "bugs": "https://github.com/ledgerchatapp/ledgerchat-record/issues",
+  "homepage": "https://github.com/ledgerchatapp/ledger-record#readme",
+  "bugs": "https://github.com/ledgerchatapp/ledger-record/issues",
   "keywords": [
     "encryption",
     "mls",
